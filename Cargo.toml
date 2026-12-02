@@ -135,5 +135,9 @@ harness = false
 name = "operations"
 harness = false
 
+[[bench]]
+name = "ci_context"
+harness = false
+
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(tracing_unstable)', 'cfg(bench_tracing_baseline)'] }
