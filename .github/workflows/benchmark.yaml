@@ -29,6 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v4
+      with:
+        persist-credentials: false
     - name: Switch to correct PR
       if: github.event_name == 'issue_comment'
       run: gh pr checkout ${{ github.event.issue.number }}
